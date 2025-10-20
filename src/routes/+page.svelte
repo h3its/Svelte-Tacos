@@ -3,7 +3,7 @@
 </script>
 
 <!-- Hero -->
-<section class="min-h-[80vh] bg-[url('Morning.png')] bg-cover bg-center bg-no-repeat text-base-content flex flex-col justify-center px-6 py-16">
+<section class="min-h-[80vh] bg-[url('/Morning.png')] bg-cover bg-center bg-no-repeat text-base-content flex flex-col justify-center px-6 py-16">
   <div class="max-w-4xl mx-auto text-center">
     <img
       src="/logo.svg"

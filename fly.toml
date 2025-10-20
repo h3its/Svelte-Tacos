@@ -1,9 +1,9 @@
-# fly.toml — Re-roll & Rally (SvelteKit static via Nginx)
-app = "reroll-and-rally"
-primary_region = "ewr"   # change if you prefer another region
+# fly.toml — Tacos On Mars (SvelteKit static via Nginx)
+app = "svelte-tacos"
+primary_region = "ewr"
 
 [build]
-  dockerfile = "Dockerfile"   # uses your prod Nginx Dockerfile at repo root
+  dockerfile = "Dockerfile"   # uses prod Nginx Dockerfile at repo root
 
 # Scale-to-zero friendly defaults
 [deploy]

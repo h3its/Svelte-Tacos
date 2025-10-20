@@ -5,9 +5,8 @@
   const { post } = data;
 </script>
 
-<article class="prose lg:prose-xl mx-auto p-6">
+<article class="prose lg:prose-xl mx-auto p-6" style="font-family:Helvetica, Arial, sans-serif">
   <h1>{post.title}</h1>
-  <h3 class="mb-2">by {post.author}</h3>
   <p class="text-sm opacity-70">{post.date} {#if post.tags?.length}• {post.tags.join(' • ')}{/if}</p>
   {#if post.cover}
     <img src="{post.cover}" alt={post.title} class="rounded-2xl my-4" />
